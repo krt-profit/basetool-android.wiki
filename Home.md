@@ -4,6 +4,10 @@ Die App ist der Begleiter zum Basetool im Browser. Sie zeigt dieselben Daten, mi
 — was du in der App siehst, siehst du auch im Browser, und umgekehrt. Sie ersetzt das Basetool
 nicht: die Verwaltung bleibt bewusst im Browser.
 
+> **Noch nicht veröffentlicht.** Es gibt bis jetzt kein Release, die Download-Adressen unten
+> laufen also noch ins Leere. Diese Seite beschreibt, wie es geht, sobald die erste Version
+> da ist — dieser Hinweis verschwindet dann.
+
 ---
 
 ## Installieren
