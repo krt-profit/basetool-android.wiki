@@ -4,10 +4,6 @@ Die App ist der Begleiter zum Basetool im Browser. Sie zeigt dieselben Daten, mi
 — was du in der App siehst, siehst du auch im Browser, und umgekehrt. Sie ersetzt das Basetool
 nicht: die Verwaltung bleibt bewusst im Browser.
 
-> **Noch nicht veröffentlicht.** Es gibt bis jetzt kein Release, die Download-Adressen unten
-> laufen also noch ins Leere. Diese Seite beschreibt, wie es geht, sobald die erste Version
-> da ist — dieser Hinweis verschwindet dann.
-
 ---
 
 ## Installieren
@@ -114,6 +110,11 @@ einzelnen Seiten.
 
 Weil es keinen Store gibt, der das für dich prüft, veröffentlichen wir bei jedem Release zwei
 Prüfsummen. Beide stehen in den Release-Notizen.
+
+Den Fingerabdruck vergleichst du am besten **nicht** mit den Notizen desselben Releases — das
+beweist nur, dass ein Release zu sich selbst passt. Der unabhängige Vergleichswert steht in der
+[README](https://github.com/krt-profit/basetool-android#readme) und wurde beim Erzeugen des
+Schlüssels festgehalten, bevor er irgendetwas signiert hat.
 
 **Der wichtigere Wert ist der Fingerabdruck des Signaturzertifikats.** Der ändert sich **nie** ohne
 eine angekündigte Schlüsselumstellung. Steht in einem Release ein anderer, stammt die Datei nicht
