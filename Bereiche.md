@@ -30,7 +30,8 @@ Die vier **Schnellaktionen** führen direkt in den passenden Bereich: *Check-In 
   Reiter *Teilnehmer*. Abmelden geht ebenso.
 - **Ein- und Auschecken**, sobald der Einsatz gestartet ist.
 - **Finanzen:** Einnahmen und Ausgaben buchen; eigene Buchungen ändern und löschen.
-- **Für die Einsatzleitung:** Teilnehmer ein- und auschecken, Anteil und Funktion an Bord setzen,
+- **Für die Einsatzleitung:** Mitglieder über die Personensuche als Teilnehmer eintragen,
+  Teilnehmer ein- und auschecken, Anteil und Funktion an Bord setzen,
   Einheiten, Crew und Frequenzen pflegen, Ablauf und Ziele bearbeiten, und im Reiter *Verwaltung*
   Titel, Beschreibung, Treffpunkt, Zeiten, Sichtbarkeit, Leitung und Manager ändern, den Einsatz
   einer Operation zuordnen, ihn **starten** und **beenden**.

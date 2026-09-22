@@ -90,6 +90,10 @@ dann erneut speichern — deine Eingabe bleibt stehen.
 **„Konnte nicht gespeichert werden. (HTTP … · Ref. …)"** Nenn die Referenz, wenn du den Fehler
 meldest.
 
+**Als Einsatzleitung ein Mitglied eintragen scheitert mit „Konnte nicht gespeichert werden."**
+Das betrifft Version 0.3.0 und älter: Seit dem 07.09.2026 nimmt der Server diesen Weg nicht mehr
+an. Die nächste App-Version nutzt den neuen Weg — aktualisieren, dann klappt es wieder.
+
 **Bildschirmfotos sind schwarz.** Die App verbietet sie ab Werk. Unter
 [Einstellungen → Screenshots erlauben](Einstellungen#app) freigeben — und danach wieder ausschalten.
 
