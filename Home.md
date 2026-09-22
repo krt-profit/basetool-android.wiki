@@ -1,168 +1,55 @@
-# Basetool-App für Android
+# Basetool-App für Android — Handbuch
 
 Die App ist der Begleiter zum Basetool im Browser. Sie zeigt dieselben Daten, mit denselben Rechten
 — was du in der App siehst, siehst du auch im Browser, und umgekehrt. Sie ersetzt das Basetool
-nicht: die Verwaltung bleibt bewusst im Browser.
+nicht: die Administration bleibt bewusst im Browser.
+
+Dieses Handbuch erklärt, was **die App** anders macht als der Browser: Installation, Anmeldung,
+Bedienung, Einstellungen, Updates und was zu tun ist, wenn etwas nicht geht. **Was ein Bereich
+fachlich bedeutet** — was ein Einsatz, eine Zusage oder ein Grant ist, wer was darf — steht im
+[Handbuch des Basetools](https://github.com/krt-profit/basetool/wiki) und gilt für die App genauso.
+Die Seiten hier verlinken jeweils dorthin.
+
+> **iPhone oder iPad?** Dafür gibt es diese App nicht. Lege das Basetool stattdessen als App auf den
+> Startbildschirm: [Web-App installieren](https://github.com/krt-profit/basetool/wiki/Web-App-installieren).
 
 ---
 
-## Installieren
+## Auf einen Blick
 
-Die App gibt es **nicht im Play Store**. Sie wird über GitHub veröffentlicht, und der bequemste Weg
-ist **Obtainium** — eine kleine App, die Updates von GitHub holt, so wie ein Store es täte.
-
-### Mit Obtainium (empfohlen)
-
-1. Obtainium installieren: <https://github.com/ImranR98/Obtainium/releases> (die Datei
-   `app-release.apk`).
-2. In Obtainium **„App hinzufügen"** und diese Adresse eintragen:
-
-   ```
-   https://github.com/krt-profit/basetool-android
-   ```
-
-3. Installieren. Obtainium meldet sich künftig von selbst, wenn eine neue Version da ist.
-
-### Ohne Obtainium
-
-Auf <https://github.com/krt-profit/basetool-android/releases> die neueste `basetool-*.apk`
-herunterladen und öffnen. Android fragt einmal, ob es Apps aus dieser Quelle installieren darf.
-Updates musst du dann selbst holen.
-
-### Was Android dich fragen wird
-
-„Installation aus unbekannten Quellen" — das ist normal und heißt nur, dass die Datei nicht aus dem
-Play Store kommt. Ob sie wirklich von uns ist, kannst du prüfen; siehe **Ist das die echte App?**
-weiter unten.
+- **Android 12 oder neuer**, Handy oder Tablet. Eine **Bildschirmsperre** (PIN, Muster, Passwort)
+  muss eingerichtet sein, sonst kann die App deine Anmeldung nicht sicher speichern.
+- **Nicht im Play Store** — installiert wird über GitHub, am bequemsten mit **Obtainium**.
+- Anmeldung mit deinem gewohnten Basetool-Zugang, über den Browser.
+- **Pflicht-Update seit 14.09.2026:** Versionen vor **0.3.0** können sich nicht mehr anmelden
+  (siehe [Updates](Updates)).
+- Kein Tracking, keine Werbung, kein Push-Dienst über Google — siehe [Datenschutz](Datenschutz).
 
 ---
 
-## Anmelden
+## Alle Seiten
 
-Mit deinem gewohnten Basetool-Zugang. Die App öffnet dafür kurz den Browser — das ist Absicht: dein
-Passwort wird nie in der App eingegeben und die App bekommt es nie zu sehen.
+**Einrichten**
 
-Wenn dein Zugang noch nicht freigeschaltet ist, sagt die App das und prüft von selbst weiter. Die
-Nutzungsbedingungen bestätigst du beim ersten Mal direkt in der App.
+- [Installation](Installation) — Obtainium oder direkt von GitHub, was Android fragt
+- [Ist das die echte App?](Echtheit-pruefen) — Zertifikat, Prüfsumme, Herkunftsnachweis
+- [Anmelden](Anmelden) — der erste Start, Freigabe, Nutzungsbedingungen
+- [Updates](Updates) — wie neue Versionen kommen, und „Update erforderlich"
 
----
+**Benutzen**
 
-## Was die App kann
+- [Bedienung](Bedienung) — Navigation auf Handy und Tablet, Org-Einheit, gesperrte Knöpfe,
+  Live-Aktualisierung, ohne Netz
+- [Bereiche](Bereiche) — was die App in jedem Bereich kann, und was im Browser bleibt
+- [Benachrichtigungen](Benachrichtigungen) — Posteingang, Glocke, Hinweise in der Statusleiste
+- [Einstellungen](Einstellungen) — Konto, Sprache, App-Sperre, Screenshots, Abmelden
 
-**Ansehen**
+**Hilfe**
 
-- **Übersicht** — was in den nächsten sieben Tagen ansteht und was ungelesen ist
-- **Einsätze** mit Detail, Teilnehmerliste und Finanzen
-- **Operationen** und dein Anteil daran
-- **Aufträge** samt Materialbedarf
-- **Lager** — Bestände bis auf die einzelne Buchung
-- **Hangar** — deine Schiffe und die Flotte der Staffel
-- **Bank** — die Konten, die du sehen darfst
-- **Mein Inventar** und deine **Blueprints**
-- **Materialbörse** — Angebote und Gesuche
-- **Raffinerie** — deine eigenen Orders
-- **Benachrichtigungen**
-
-**Ändern**
-
-- an Einsätzen an- und abmelden, ein- und auschecken, Auszahlung wählen
-- Einsatz-Finanzen buchen
-- Schiffe im Hangar anlegen, ändern, löschen
-- ein- und ausbuchen im Lager
-- dich auf Aufträge setzen, Notizen schreiben, als Logistiker den Status ändern
-- eigenes Inventar und eigene Blueprints pflegen
-- Kontoeinstellungen, wenn du für ein Konto verantwortlich bist
-- auf der Materialbörse anbieten, suchen und „Ich kann liefern" melden
-- Raffinerie-Erträge ins Lager buchen
-
-**Was die App nicht kann, und auch nicht können soll**
-
-Die **Administration** bleibt im Browser — Rollen, Mitglieder, Kataloge, Einsatzplanung. Ebenso die
-**Bankangestellten-Ansicht** (Ein- und Auszahlungen, Überweisungen) und die **Beförderungs-Matrix**.
-Datei-Importe (Fleetview, Blueprints, Raffinerie-Screenshots) kommen später.
+- [Datenschutz](Datenschutz) — was auf dem Gerät liegt, welche Berechtigungen die App hat
+- [Fehlerbehebung](Fehlerbehebung) — Meldungen und was dagegen hilft
 
 ---
 
-## Gut zu wissen
-
-**Die App aktualisiert sich live.** Ändert jemand im Browser einen Auftrag oder das Lager, zieht die
-App den betroffenen Bereich nach — ohne dass du etwas tust. Umgekehrt genauso.
-
-**Benachrichtigungen erreichen dich nur, solange die App läuft.** Es gibt bewusst keinen
-Push-Dienst: das würde bedeuten, deine Benachrichtigungen über Google laufen zu lassen. Auf dem
-Sperrbildschirm steht ohnehin nie mehr als „Neue Benachrichtigung".
-
-**Ohne Netz** kannst du weiterlesen, was schon geladen war. Ändern geht nicht — die Knöpfe sind dann
-abgeschaltet, statt dass die App etwas sammelt und später mit veralteten Daten losschickt.
-
-**Ist der Server ausgelastet**, versucht die App es selbst noch einmal und zeigt dir, in wie vielen
-Sekunden.
-
-**App-Sperre.** In den Einstellungen kannst du die App hinter Fingerabdruck oder Gesichtsentsperrung
-legen. Dein Anmelde-Token liegt dann verschlüsselt und ist ohne Entsperrung nicht lesbar.
-
-**Screenshots sind aus — du kannst sie freigeben.** Ab Werk verbietet die App Bildschirmfotos und
-Aufnahmen, überall und nicht nur auf einzelnen Seiten. Brauchst du ein Bild, etwa für eine
-Fehlermeldung, schaltest du in den Einstellungen unter „App" den Schalter **Screenshots erlauben**
-ein. Dann zeigt allerdings auch die App-Übersicht deines Handys deine Daten — schalte ihn danach
-wieder aus.
-
----
-
-## Ist das die echte App?
-
-Weil es keinen Store gibt, der das für dich prüft, veröffentlichen wir bei jedem Release zwei
-Prüfsummen. Beide stehen in den Release-Notizen.
-
-Den Fingerabdruck vergleichst du am besten **nicht** mit den Notizen desselben Releases — das
-beweist nur, dass ein Release zu sich selbst passt. Der unabhängige Vergleichswert steht in der
-[README](https://github.com/krt-profit/basetool-android#readme) und wurde beim Erzeugen des
-Schlüssels festgehalten, bevor er irgendetwas signiert hat.
-
-**Der wichtigere Wert ist der Fingerabdruck des Signaturzertifikats.** Der ändert sich **nie** ohne
-eine angekündigte Schlüsselumstellung. Steht in einem Release ein anderer, stammt die Datei nicht
-von uns — Android würde ein Update damit ohnehin verweigern.
-
-Der zweite Wert ist die Prüfsumme der APK selbst; damit prüfst du, ob die heruntergeladene Datei
-unterwegs verändert wurde.
-
-Beide findest du bei jedem Release unter „Prüfsummen".
-
----
-
-## Was die App über dich speichert
-
-Auf dem Gerät bleibt nur, was die App zum Arbeiten braucht: dein Anmelde-Token (verschlüsselt) und
-die zuletzt geladenen Inhalte. Nichts davon wird in eine Cloud gesichert oder auf ein neues Handy
-übertragen.
-
-Es gibt **keine Analyse, keine Werbung, kein Tracking** und keinen automatischen Absturzbericht. Ein
-Absturz wird auf dem Gerät notiert; ob du ihn schickst, entscheidest du.
-
-Abmelden löscht alles Lokale. Die vollständige Datenschutzerklärung erreichst du in der App unter
-**Einstellungen → Datenschutz** und im Browser unter <https://profit-base.online/privacy>.
-
----
-
-## Wenn etwas nicht geht
-
-**„Freigabe ausstehend"** — dein Zugang ist noch nicht freigeschaltet. Die App prüft jede Minute
-selbst nach.
-
-**„Update erforderlich"** — deine Version wird vom Server nicht mehr bedient. Über die Schaltfläche
-kommst du zur aktuellen.
-
-**„Signal Lost"** — der Bereich ließ sich nicht laden. Meist ist das die Verbindung; bleibt es, sag
-Bescheid.
-
-**Die App startet nach einem Update nicht mehr** oder Android verweigert die Installation: dann
-wurde die neue Datei mit einem anderen Schlüssel signiert. Nicht deinstallieren, sondern fragen —
-Deinstallieren löscht deine App-Sperre und deine Anmeldung mit.
-
-Fehler und Wünsche gehören nach
-<https://github.com/krt-profit/basetool-android/issues> oder in den üblichen Discord-Kanal.
-
----
-
-Das vollständige Handbuch zum Basetool selbst — Einsätze, Lager, Bank, Rollen und alles Weitere —
-steht im [Wiki des Hauptprojekts](https://github.com/krt-profit/basetool/wiki).
+Fehler und Wünsche gehören nach <https://github.com/krt-profit/basetool-android/issues> oder in den
+üblichen Discord-Kanal.
