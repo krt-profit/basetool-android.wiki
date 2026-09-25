@@ -91,8 +91,9 @@ dann erneut speichern — deine Eingabe bleibt stehen.
 meldest.
 
 **Als Einsatzleitung ein Mitglied eintragen scheitert mit „Konnte nicht gespeichert werden."**
-Das betrifft Version 0.3.0 und älter: Seit dem 07.09.2026 nimmt der Server diesen Weg nicht mehr
-an. Die nächste App-Version nutzt den neuen Weg — aktualisieren, dann klappt es wieder.
+Das betraf Version 0.3.0 und älter: Seit dem 07.09.2026 nimmt der Server diesen Weg nicht mehr
+an. Behoben in **0.3.1** (25.09.2026) — aktualisieren, dann klappt es wieder. Ältere Versionen
+bedient der Server seitdem ohnehin nicht mehr.
 
 **Bildschirmfotos sind schwarz.** Die App verbietet sie ab Werk. Unter
 [Einstellungen → Screenshots erlauben](Einstellungen#app) freigeben — und danach wieder ausschalten.

@@ -21,8 +21,9 @@ Die Seiten hier verlinken jeweils dorthin.
   muss eingerichtet sein, sonst kann die App deine Anmeldung nicht sicher speichern.
 - **Nicht im Play Store** — installiert wird über GitHub, am bequemsten mit **Obtainium**.
 - Anmeldung mit deinem gewohnten Basetool-Zugang, über den Browser.
-- **Pflicht-Update seit 14.09.2026:** Versionen vor **0.3.0** können sich nicht mehr anmelden
-  (siehe [Updates](Updates)).
+- **Pflicht-Update seit 25.09.2026:** Versionen vor **0.3.1** zeigen „Update erforderlich“
+  (siehe [Updates](Updates)). Versionen vor 0.3.0 konnten sich schon seit dem 14.09.2026 nicht mehr
+  anmelden.
 - Kein Tracking, keine Werbung, kein Push-Dienst über Google — siehe [Datenschutz](Datenschutz).
 
 ---
