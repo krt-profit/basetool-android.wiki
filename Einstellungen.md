@@ -13,10 +13,17 @@ Ganz oben steht, **als wer** du auf diesem Gerät angemeldet bist. Darunter:
 | **Aktive Org-Einheit** | Welche Einheit die App gerade zeigt. Ein Tipp öffnet denselben Umschalter wie der Chip oben in der Leiste (siehe [Bedienung](Bedienung#die-obere-leiste-org-einheit-und-glocke)). |
 | **Auszahlungspräferenz** | *Auszahlung* oder *Org-Kasse* — deine Voreinstellung für Einsätze. |
 | **Blueprints mit Org teilen** | Ob deine Blueprints in der [Blueprint-Verfügbarkeit](https://github.com/krt-profit/basetool/wiki/Blueprint-Verfuegbarkeit) für andere sichtbar sind. |
+| **RSI-Handle (optional)** | Dein Handle aus dem Spiel. *Neu mit dem nächsten Update nach 0.3.1.* |
 
-Auszahlungspräferenz und Blueprint-Freigabe liegen **auf dem Server**, nicht auf dem Gerät: sie gelten
-auf allen deinen Geräten und im Browser, und was du im Browser änderst, zeigt die App auch. Lassen
-sie sich nicht laden, sagt die App das und bietet **„Erneut versuchen"** an.
+Auszahlungspräferenz, Blueprint-Freigabe und RSI-Handle liegen **auf dem Server**, nicht auf dem
+Gerät: sie gelten auf allen deinen Geräten und im Browser, und was du im Browser änderst, zeigt die
+App auch. Lassen sie sich nicht laden, sagt die App das und bietet **„Erneut versuchen"** an.
+
+**RSI-Handle.** Trag ihn ins Feld ein und tippe **„Speichern"**; zum Entfernen leerst du das Feld und
+speicherst. Wofür er gut ist, steht direkt darunter: ein verbundenes Tool darf fragen, ob ein Handle
+zu dir gehört — das Basetool antwortet nur *ja*, *nein* oder *unbekannt* und gibt den Handle nie
+heraus. Ein Handle hat 3 bis 60 Zeichen aus Buchstaben, Ziffern, Unterstrich und Bindestrich. Ist
+er schon einem anderen Profil zugeordnet, sagt das Feld es — wem, verrät es nicht.
 
 Deinen Rang zeigt die App nicht — das Beförderungssystem ist in der App noch nicht freigegeben.
 
