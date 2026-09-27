@@ -78,6 +78,45 @@ du über den Einsatz selbst einer Operation zu.
   auf der Materialbörse liegen, sind gekennzeichnet.
 - **Game-Items** (unter „Mehr") zeigt den Bestand nach Item statt nach Material.
 
+### Mein Lager
+
+*Neu mit dem nächsten Update nach 0.3.1.*
+
+Oben im Lager wechselst du zwischen **„Org-Lager"** und **„Mein Lager"**. „Mein Lager" zeigt nur
+deinen eigenen Bestand — persönlich und gemeinsam, Material und Items — im selben Baum.
+
+- **Filter:** „Nur persönliche" / „Nur nicht-persönliche" und nach Ort. Das Filter-Symbol oben
+  rechts klappt die Filterzeile ein; eingeklappt zählt es die aktiven Filter.
+- Jeder Stapel zeigt seine **Einheit** — oder „Keine Einheit", etwa für Bestand, der aus einem
+  anderen Tool kommt — und „Persönlich", wenn er dir allein gehört.
+- Über das **⋮** an einem Eintrag:
+  - **„Als persönlich"** / **„Ins gemeinsame Lager"** — ganz oder als Teilmenge. Beim Weg ins
+    gemeinsame Lager wählst du die Einheit, in deren Lager er landet.
+  - **„Einheit ändern"** — auf eine deiner Einheiten oder auf „Keine Einheit".
+  - **„Zum Auftrag"** — öffnet die Materialsammelübersicht des Auftrags, dem der Eintrag zugeordnet
+    ist. Dort markierst du ihn als geliefert.
+- **Mehrere Einträge:** lange drücken, auswählen, dann in der Leiste unten *Ausbuchen*,
+  *Umbuchen* oder über **⋮** *Einheit ändern*. Die App sagt danach, was umgebucht wurde und was
+  übersprungen wurde — und warum.
+- **Einbuchen als „Persönlich":** ein persönlicher Eintrag ist keinem Auftrag und keinem Einsatz
+  zugeordnet; das Formular sagt dir, welche Zuordnungen dabei wegfallen.
+
+### Gestohlene Ware
+
+*Neu mit dem nächsten Update nach 0.3.1.*
+
+Gestohlener Bestand trägt überall, wo die App Bestand zeigt, einen roten Hinweis **„Gestohlen"** —
+im Lager, bei der Übergabe und Herstellung eines Auftrags und in der Materialbörse. Gestohlene und
+reguläre Ware desselben Materials am selben Ort bilden **zwei Stapel**, weil gestohlene Ware an
+regulären Terminals nicht verkäuflich ist.
+
+- **Filter** in beiden Lagern: „Ohne gestohlene" / „Nur gestohlene".
+- Sobald das Basetool es freischaltet: beim Einbuchen **„Gestohlen"** ankreuzen, und über das **⋮**
+  eines Eintrags **„Als gestohlen markieren"** oder die Markierung **entfernen** — auch für eine
+  Teilmenge, die dann ein eigener Eintrag wird, oder für eine Auswahl über die Leiste unten. Ist ein
+  Teil davon auf der Materialbörse angeboten, lehnt das Basetool eine Teilung ab, die das Angebot
+  unterschreiten würde, und nennt das Angebot.
+
 ## Hangar
 
 → Handbuch: [Hangar](https://github.com/krt-profit/basetool/wiki/Hangar)
