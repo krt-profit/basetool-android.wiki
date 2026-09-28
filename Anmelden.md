@@ -53,6 +53,20 @@ den vollständigen Text, genau so, wie er auf dem Server steht:
 
 Das passiert nur einmal je Fassung. Ändern sich die Bedingungen, fragt die App erneut.
 
+### Wenn sich die Bedingungen ändern, während die App offen ist
+
+*Neu mit dem nächsten Update nach 0.3.1.*
+
+Dann erscheint über dem Bildschirm, auf dem du gerade bist, **„Nutzungsbedingungen
+aktualisiert"** mit der neuen Fassung. Es gibt genau zwei Wege weiter:
+
+- **„Bestätigen"** — die App speichert deine Zustimmung, schließt das Fenster und schickt ab, was
+  gerade abgelehnt wurde. Du machst genau dort weiter, wo du warst; Eingaben bleiben erhalten.
+- **„Abmelden"** — ohne Zustimmung geht es nicht weiter.
+
+Wegtippen oder mit „Zurück" schließen lässt sich das Fenster nicht: es käme beim nächsten Schritt
+sofort wieder. Ohne Verbindung ist „Bestätigen" ausgegraut, bis das Gerät wieder online ist.
+
 ---
 
 ## Danach
