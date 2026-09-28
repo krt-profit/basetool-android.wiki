@@ -144,7 +144,10 @@ Zwei Reiter:
   entfernen, und **„Blueprints importieren"**: die JSON-Datei aus dem
   [SC Extractor](https://github.com/krt-profit/basetool-sc-extractor/wiki) einlesen, mit Vorschau
   vor dem Übernehmen. *Neu mit dem nächsten Update nach 0.3.1:* die Liste aktualisiert sich von
-  selbst, auch wenn ein verbundenes Tool Blueprints für dich einträgt.
+  selbst, auch wenn ein verbundenes Tool Blueprints für dich einträgt. Das Detail eines Blueprints
+  (auf dem Tablet rechts, auf dem Handy beim Antippen) nennt außerdem seine **Herkunft** — etwa
+  „Herkunft: Spiel-Log über versekit" oder „Herkunft: Datei-Import". Ältere Einträge, für die keine
+  Herkunft erfasst ist, zeigen keine Zeile.
 
 **Blueprint-Verfügbarkeit** (unter „Mehr") zeigt org-weit, wer welchen Blueprint hat — mit der Rolle
 Officer. → Handbuch:
