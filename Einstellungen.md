@@ -14,6 +14,7 @@ Ganz oben steht, **als wer** du auf diesem Gerät angemeldet bist. Darunter:
 | **Auszahlungspräferenz** | *Auszahlung* oder *Org-Kasse* — deine Voreinstellung für Einsätze. |
 | **Blueprints mit Org teilen** | Ob deine Blueprints in der [Blueprint-Verfügbarkeit](https://github.com/krt-profit/basetool/wiki/Blueprint-Verfuegbarkeit) für andere sichtbar sind. |
 | **RSI-Handle (optional)** | Dein Handle aus dem Spiel. *Neu mit dem nächsten Update nach 0.3.1.* |
+| **Verbundene Anwendungen** | Öffnet im Browser die Seite, auf der du siehst, welche Tools mit deinem Konto verbunden sind, und sie trennst. Die Seite gibt es nur im Browser. *Neu mit dem nächsten Update nach 0.3.1.* |
 
 Auszahlungspräferenz, Blueprint-Freigabe und RSI-Handle liegen **auf dem Server**, nicht auf dem
 Gerät: sie gelten auf allen deinen Geräten und im Browser, und was du im Browser änderst, zeigt die

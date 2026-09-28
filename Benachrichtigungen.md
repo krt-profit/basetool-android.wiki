@@ -34,6 +34,11 @@ Das ist Absicht: Es gibt **keinen Push-Dienst**. Ein Push bei geschlossener App 
 Benachrichtigungen über Google laufen zu lassen, und das tut diese App nicht. Und eine offene
 Verbindung im Hintergrund würde nur Akku kosten.
 
+*Neu mit dem nächsten Update nach 0.3.1:* Jede Benachrichtigung trägt ihren eigenen Text — auch
+ein Löschantrag und seine Ablehnung, eine **neu verbundene Anwendung** (warst du das nicht, trenne
+sie unter [Einstellungen](Einstellungen) → „Verbundene Anwendungen") und die Rücknahme ihrer
+Änderungen durch die Administration. Bisher standen diese vier nur als „Neue Benachrichtigung" da.
+
 **Auf dem Sperrbildschirm** steht nie mehr als *„Neue Benachrichtigung"* — kein Inhalt, keine
 Beträge, keine Namen.
 

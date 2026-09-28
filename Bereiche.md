@@ -127,6 +127,10 @@ Text einfügen; erkannt werden CCU-Game-Fleetview, HangarXPLOR-Shiplist und Flee
 **Home-Location setzen** für die ganze Flotte und **Hangar leeren**. Beide Sammelaktionen sagen vorher,
 wie viele Schiffe betroffen sind.
 
+*Neu mit dem nächsten Update nach 0.3.1:* Deine Schiffsliste aktualisiert sich von selbst, wenn du
+im Browser etwas änderst oder ein verbundenes Tool Schiffe für dich schreibt — und was du in der App
+änderst, sehen deine offenen Browser-Tabs sofort.
+
 ## Mein Inventar und Blueprints
 
 → Handbuch: [Persönliches Inventar](https://github.com/krt-profit/basetool/wiki/Persoenliches-Inventar)
@@ -139,7 +143,8 @@ Zwei Reiter:
   Schalter rechnet die Raffinerie mit. Hinzufügen (auch mehrere auf einmal), Notiz ändern,
   entfernen, und **„Blueprints importieren"**: die JSON-Datei aus dem
   [SC Extractor](https://github.com/krt-profit/basetool-sc-extractor/wiki) einlesen, mit Vorschau
-  vor dem Übernehmen.
+  vor dem Übernehmen. *Neu mit dem nächsten Update nach 0.3.1:* die Liste aktualisiert sich von
+  selbst, auch wenn ein verbundenes Tool Blueprints für dich einträgt.
 
 **Blueprint-Verfügbarkeit** (unter „Mehr") zeigt org-weit, wer welchen Blueprint hat — mit der Rolle
 Officer. → Handbuch:
