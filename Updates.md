@@ -31,7 +31,7 @@ Der Server kann eine Mindestversion vorgeben. Ist deine Version älter, zeigt di
 nicht mehr klappen würde. **„Zur Download-Seite"** öffnet die neueste Version auf GitHub. Deine
 gespeicherten Daten bleiben erhalten.
 
-Ab der Version nach 0.4.0 prüft die App das nicht nur beim Start: auch wenn du zur App zurückkehrst
+Ab Version 0.5.0 prüft die App das nicht nur beim Start: auch wenn du zur App zurückkehrst
 oder der Server einen Aufruf nicht mehr kennt, fragt sie nach — höchstens einmal pro Minute. Nach
 einer Server-Umstellung erscheint „Update erforderlich" dann sofort, statt dass einzelne Bildschirme
 „Signal Lost" zeigen. Ohne Netz läuft die App weiter wie zuvor.
