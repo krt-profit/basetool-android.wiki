@@ -73,7 +73,9 @@ du über den Einsatz selbst einer Operation zu.
 - **Ausbuchen** als *Verwerfen, Umbuchen* oder *Verkaufen* — beim Verkaufen zeigt die App die
   Terminals mit ihrem Preis. Beim Umbuchen wählst du Nutzer, Ort und Org-Einheit.
 - **Mehrere Einträge auf einmal:** lange drücken, weitere Zeilen antippen, dann *Umbuchen* oder
-  *Ausbuchen* in der Leiste unten.
+  *Ausbuchen* in der Leiste unten. Das geht nur mit **deinen eigenen** Einträgen — auch als
+  Logistiker. Enthält die Auswahl einen fremden Eintrag, sind beide Knöpfe gesperrt und sagen
+  warum; die Auswahl bleibt stehen. Fremde Einträge bearbeitest du einzeln.
 - Das **Ziel-Symbol** an einem Eintrag ordnet ihn Aufträgen und Einsätzen zu; Einträge, die schon
   auf der Materialbörse liegen, sind gekennzeichnet.
 - **Game-Items** (unter „Mehr") zeigt den Bestand nach Item statt nach Material.
