@@ -23,6 +23,16 @@ eine Vorschau: nichts davon wird dort als gelesen markiert.
 
 ---
 
+## Welche Arten du erhältst
+
+*Neu mit dem nächsten Update nach 0.5.0.* Unter [Einstellungen](Einstellungen#benachrichtigungen)
+schaltest du einzelne **Arten** von Benachrichtigungen ab, zum Beispiel die zu neuen Aufträgen. Eine
+abbestellte Art kommt weder in den Posteingang noch als Hinweis in die Statusleiste; was du schon
+bekommen hast, bleibt. Wenige Arten — gesetzliche Fristen und Sicherheitshinweise — lassen sich nicht
+abbestellen.
+
+---
+
 ## Hinweise in der Statusleiste — nur, solange die App offen ist
 
 Die App kann dir Hinweise in die Statusleiste legen, zum Beispiel *„Neuer Auftrag #9 für IRI"*. Das

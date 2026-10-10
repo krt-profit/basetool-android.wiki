@@ -1,6 +1,6 @@
 # Einstellungen
 
-Du erreichst die Einstellungen über **„Mehr" → „Einstellungen"**. Die Seite hat drei Gruppen.
+Du erreichst die Einstellungen über **„Mehr" → „Einstellungen"**. Die Seite hat vier Gruppen.
 
 ---
 
@@ -47,6 +47,27 @@ nicht lesbar ist. Ohne eingerichtete Gerätesperre ist der Schalter ausgegraut.
 und auch die App-Übersicht deines Handys zeigt dann keine Vorschau. Brauchst du ein Bild, etwa für
 eine Fehlermeldung, schalte den Schalter ein. Dann zeigt allerdings auch die App-Übersicht deine
 Daten — **schalte ihn danach wieder aus.**
+
+---
+
+## Benachrichtigungen
+
+*Neu mit dem nächsten Update nach 0.5.0.* Hier wählst du, **welche Arten von Benachrichtigungen** du
+erhältst. Jede Art hat einen Schalter, gruppiert wie im Browser: Aufträge, Kartellbank,
+Materialbörse, Lager, Verbundene Anwendungen, Konto & Verwaltung und Weitere. Der Schalter ist an,
+solange du die Art erhältst; ein Tipp auf die Zeile schaltet sie um und speichert sofort.
+
+Eine abbestellte Art landet **weder im Posteingang noch als Hinweis in der Statusleiste** — bereits
+erhaltene Benachrichtigungen bleiben. Dieselbe Einstellung gilt im Browser (Profil →
+Benachrichtigungen) und auf allen deinen Geräten, sie liegt auf dem Server.
+
+Drei Arten lassen sich **nicht abbestellen** und stehen ausgegraut an: der Löschantrag eines
+Mitglieds, die Ablehnung deines eigenen Löschantrags (beide wegen gesetzlicher Fristen) und die Meldung
+über eine neu verbundene Anwendung (ein Sicherheitshinweis). Gibt der Server später eine neue Art
+dazu, erscheint sie unter **Weitere**, bis die App sie benennt.
+
+Schlägt das Speichern fehl, springt der Schalter zurück und die App sagt es; lässt sich die Liste
+nicht laden, bietet sie **„Erneut versuchen"** an.
 
 ---
 
