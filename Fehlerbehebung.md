@@ -95,6 +95,11 @@ Das betraf Version 0.3.0 und älter: Seit dem 07.09.2026 nimmt der Server diesen
 an. Behoben in **0.3.1** (25.09.2026) — aktualisieren, dann klappt es wieder. Ältere Versionen
 bedient der Server seitdem ohnehin nicht mehr.
 
+**Auszahlungspräferenz, Blueprint-Freigabe oder RSI-Handle lassen sich nicht speichern („Die
+Änderung wurde nicht gespeichert …").** Das betrifft Version 0.6.0 und älter, sobald der Server die
+Auszahlungspräferenz und die Blueprint-Freigabe getrennt vom Konto versioniert. Behoben im nächsten
+Update nach 0.6.0 — aktualisieren, dann speichert jede der drei Einstellungen für sich.
+
 **Bildschirmfotos sind schwarz.** Die App verbietet sie ab Werk. Unter
 [Einstellungen → Screenshots erlauben](Einstellungen#app) freigeben — und danach wieder ausschalten.
 
