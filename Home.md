@@ -1,5 +1,17 @@
 # Basetool-App für Android — Handbuch
 
+> **Die App wird eingestellt — 17.10.2026.** Es kommt keine neue Version mehr; 0.6.1 bleibt die
+> letzte. Die Schnittstelle, über die die App mit dem Server spricht, wird abgeschaltet; danach kann
+> sich eine installierte App **nicht mehr verbinden**. Ein Datum dafür steht noch nicht fest — bis
+> dahin läuft die App wie bisher.
+>
+> **Das Basetool gibt es weiterhin auf Handy und Tablet: als Web-App.** Du legst es wie eine App auf
+> den Startbildschirm — eigenes Symbol, eigenes Fenster, keine Adressleiste — und es kann alles, was
+> auch der Browser kann, die Administration eingeschlossen. So geht es:
+> **[Web-App installieren](https://github.com/krt-profit/basetool/wiki/Web-App-installieren)**.
+>
+> Dieses Handbuch bleibt stehen, solange die App noch läuft. Es wird nicht mehr fortgeschrieben.
+
 Die App ist der Begleiter zum Basetool im Browser. Sie zeigt dieselben Daten, mit denselben Rechten
 — was du in der App siehst, siehst du auch im Browser, und umgekehrt. Sie ersetzt das Basetool
 nicht: die Administration bleibt bewusst im Browser.

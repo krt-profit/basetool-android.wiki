@@ -1,5 +1,12 @@
 # Updates
 
+> **Es kommen keine neuen Versionen mehr (17.10.2026).** 0.6.1 ist die letzte; Obtainium wird dir
+> nichts mehr anbieten. Zeigt die App nach einer Server-Umstellung **„Update erforderlich"**, führt
+> „Zur Download-Seite" zu genau der Version, die du schon hast — dann ist für diese App Schluss.
+> Weiter geht es mit der
+> **[Web-App](https://github.com/krt-profit/basetool/wiki/Web-App-installieren)** auf dem
+> Startbildschirm; deine Daten liegen ohnehin auf dem Server und sind alle da.
+
 Neue Versionen erscheinen auf der
 [Releases-Seite](https://github.com/krt-profit/basetool-android/releases). Die App selbst lädt
 **nichts** nach und fragt nicht bei GitHub nach — das übernimmt Obtainium, oder du holst die Datei

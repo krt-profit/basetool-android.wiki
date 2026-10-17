@@ -1,5 +1,11 @@
 # Installation
 
+> **Die App wird eingestellt (17.10.2026) — installiere sie nicht mehr neu.** Eine frische
+> Installation lohnt sich nicht: die Schnittstelle zum Server wird abgeschaltet, danach kann die App
+> nichts mehr laden. Lege das Basetool stattdessen als
+> **[Web-App](https://github.com/krt-profit/basetool/wiki/Web-App-installieren)** auf den
+> Startbildschirm. Diese Seite bleibt für alle stehen, die die App schon haben.
+
 Die App gibt es **nicht im Play Store**. Sie wird über GitHub veröffentlicht, und der bequemste Weg
 ist **Obtainium** — eine kleine App, die Updates von GitHub holt, so wie ein Store es täte.
 

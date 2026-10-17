@@ -1,5 +1,8 @@
 ### Basetool-App für Android
 
+> **Eingestellt.** Keine neuen Versionen mehr.
+> [Web-App installieren](https://github.com/krt-profit/basetool/wiki/Web-App-installieren)
+
 **[Startseite](Home)**
 
 **Einrichten**
